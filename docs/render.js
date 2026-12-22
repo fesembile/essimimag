@@ -120,7 +120,7 @@ function renderArticle(root) {
   const a = byId.get(id);
 
   if (!a) {
-    document.title = "Story not found · Essimi Magazine";
+    document.title = "Story not found · esimi Magazine";
     root.replaceChildren(
       h("div", { class: "article-header" },
         h("h1", { text: "We couldn't find that story" }),
@@ -130,7 +130,7 @@ function renderArticle(root) {
     return;
   }
 
-  document.title = `${a.title} · Essimi Magazine`;
+  document.title = `${a.title} · esimi Magazine`;
 
   const index = ARTICLES.indexOf(a);
   const previous = ARTICLES[index - 1];
