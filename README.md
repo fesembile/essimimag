@@ -86,7 +86,6 @@ Blocks you can use in `body`:
 
 Put pictures in `public/img/` and refer to them as `img/name.jpg`. For the big photo at the top of an article add `hero: { src: "img/name.jpg", alt: "...", caption: "..." }`.
 
-If something doesn't show, press F12 in the browser and open the Console tab: `render.js` prints a warning for missing fields, duplicate ids and unknown ids.
 =======
 # essimimag
 magazine webapplication
